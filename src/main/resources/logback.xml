@@ -1,0 +1,5 @@
+<configuration>
+    <logger name="org.telegram.telegrambots" level="OFF"/>
+    <logger name="org.apache.http" level="OFF"/>
+    <logger name="org.apache.http.wire" level="OFF"/>
+</configuration>

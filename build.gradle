@@ -1,0 +1,48 @@
+plugins {
+    id 'com.github.johnrengelman.shadow' version '8.1.1'
+    id 'java'
+}
+
+group = 'com.hatoyashi.telegramapi'
+version = '1.0'
+
+def buildPath = System.getenv('BUILD_PATH') ?: 'build'
+
+repositories {
+    mavenCentral()
+}
+
+processResources {
+    filesMatching('**/metadata.yml') {
+        filter {
+            it.replace('%PROJECT_VERSION%', version)
+        }
+    }
+}
+
+dependencies {
+    compileOnly files('./libs/ProjectZomboid-core-41.78.16.jar')
+    compileOnly files('./libs/ProjectZomboid-libs-41.78.16.jar')
+
+    compileOnly 'org.javassist:javassist:3.30.2-GA'
+
+    compileOnly files('./libs/Avrix-Core-1.5.2.jar')
+
+    implementation 'org.telegram:telegrambots:6.7.0'
+    implementation 'org.telegram:telegrambots-meta:6.7.0'
+    implementation 'org.slf4j:slf4j-api:1.7.36'
+    implementation 'ch.qos.logback:logback-classic:1.2.11'
+}
+
+
+shadowJar {
+    archiveFileName.set("${rootProject.name}-${version}.jar")
+    destinationDirectory.set(file(buildPath))
+
+    manifest {
+        attributes(
+                'Implementation-Title': rootProject.name,
+                'Implementation-Version': version,
+        )
+    }
+}

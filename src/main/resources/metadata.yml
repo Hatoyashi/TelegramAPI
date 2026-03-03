@@ -1,0 +1,13 @@
+name: "Telegram API"
+id: "telegram-api"
+description: "Telegram API for project zomboid."
+author: "Hatoyashi"
+version: "%PROJECT_VERSION%" # Do not change it, as it is inserted automatically when building the project
+environment: "server" # or client, or both
+license: "MIT"
+contacts: "https://github.com/hatoyashi/"
+entrypoints:
+  - "com.hatoyashi.telegramapi.Main"
+dependencies:
+  pz-core: ">=41.78.16"
+  avrix-loader: ">=1.5.2"

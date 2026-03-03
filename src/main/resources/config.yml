@@ -1,0 +1,32 @@
+# https://gist.github.com/nafiesl/4ad622f344cd1dc3bb1ecbe468ff9f8a#create-a-telegram-bot-and-get-a-bot-token
+BotToken: "..."
+
+UserBot: "..." # Without "@"
+
+# https://gist.github.com/nafiesl/4ad622f344cd1dc3bb1ecbe468ff9f8a#get-chat-id-for-a-group-chat
+IdGroup: "..."
+
+# WARNING! The bot should have access to all messages in the group. It would also be helpful to grant it full permissions. I recommend enabling Inline-mode as well.
+
+gameMessage: "<RGB:0.35,0.40,0.95> [Telegram] <SPACE> <RGB:0.58,0.58,0.78> <NICKNAME>: <SPACE> <RGB:1,1,1> <MESSAGE>"
+groupMessage: "<b><NICKNAME></b>: <SPACE> <MESSAGE>"
+playerJoin: "👋 Player <b><PLAYER></b> has connected to the server! (Players: <CURRENT_PLAYERS>/<MAX_PLAYERS>)"
+startServer: "🔁 The server started successfully!"
+stopServer: "⛔ Server stopped for maintenance!"
+playerLeave: "🚶‍♂️ Player <b><PLAYER></b> disconnected from the server! (Players: <CURRENT_PLAYERS>/<MAX_PLAYERS>)"
+playerDeath: "💀 <b><PLAYER></b> is died!"
+playerDeathBattle: "⚔️ <b><PLAYER></b> was killed by <b><ENEMY></b>!"
+playerBan: "🛑 Player <b><PLAYER></b> was banned by <b><ADMIN></b> from the server for the following reasons: <b><REASON></b>!"
+playerKick: "🛑 Player <b><PLAYER></b> was kicked by <b><ADMIN></b> from the server for the following reasons: <b><REASON></b>!"
+commandNoPlayers: "There are no players on the server!"
+commandPlayers: "Online players <CURRENT_PLAYERS>/<MAX_PLAYERS>"
+
+# --For Telegram--
+
+# <b>text</b> - bold
+# <i>text</i> - italic
+# <u>text</u> - underline
+# <s>text</s> - strikethrough
+# <a href="URL">text</a> - link
+# <code>text</code> - inline code
+# <pre>text</pre> - code block
